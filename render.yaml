@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: spam-email-detector-bishwo
+    name: spam-email-detector-bishwo-lnem
     runtime: python
     plan: free
     region: ohio

@@ -6,8 +6,8 @@ A production-ready machine learning web application and REST API that classifies
 
 ## Live Demo
 
-- **Web App:** https://spam-email-detector-bishwo.onrender.com
-- **Interactive API Docs (Swagger UI):** https://spam-email-detector-bishwo.onrender.com/docs
+- **Web App:** https://spam-email-detector-bishwo-lnem.onrender.com
+- **Interactive API Docs (Swagger UI):** https://spam-email-detector-bishwo-lnem.onrender.com/docs
 
 > Note: Hosted on Render's free tier, so the first request after ~15 minutes of inactivity may take 30–50 seconds while the service spins up.
 

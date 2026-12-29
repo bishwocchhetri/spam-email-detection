@@ -73,6 +73,8 @@ class SpamPredictor:
             token = raw_name.split("__", 1)[-1].strip()
             if token in _TOKEN_LABELS:
                 return _TOKEN_LABELS[token]
+            if "token" in token:
+                return None
             # Show clean human-readable word tokens, not numeric/char fragments.
             if len(token) >= 3 and token.replace(" ", "").isalpha():
                 return token
