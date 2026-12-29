@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: spam-email-detector-bishwo
+    runtime: python
+    plan: free
+    region: ohio
+    branch: main
+    buildCommand: pip install --upgrade pip && pip install -r requirements.txt && python -m src.train
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    numInstances: 1
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.13.9"
